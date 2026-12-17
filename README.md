@@ -7,8 +7,6 @@ Course material on the bioinformatics course of dRNAseq data analysis for [Physa
 - **Where it runs:** Google Colab (Days 1–3; Day 4 scenarios 2 and 3). Day 4 scenario 1 runs on your own Linux server.
 - **Data:** all public, mostly the ONT UHRR/HG002 direct RNA release (RNA004 chemistry).
 
-> Replace `USER/REPO` in the links below with this repository's GitHub path to make the "Open in Colab" links work.
-
 ## 🖼️ Outline
 
 | Day | Topic | Folder |
@@ -18,7 +16,7 @@ Course material on the bioinformatics course of dRNAseq data analysis for [Physa
 | 3 | Poly(A) tail length and RNA modifications (m6A, m5C, inosine, pseudouridine) | [day3](day3/) |
 | 4 | Three hands-on scenarios: an isoform pipeline, tRIBO-seq, rRNA fingerprinting | [day4](day4/) |
 
-Slides: [slides](slides/).
+Slides: [slides](Nanopore%20Direct%20RNA%20Sequencing%20–%20Course%20Slides%20-%20FINAL.pptx).
 
 ## 📔 How to use the Colab notebooks
 
