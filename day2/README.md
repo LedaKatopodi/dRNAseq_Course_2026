@@ -4,7 +4,7 @@
 
 | Notebook | Colab | Time |
 | --- | --- | --- |
-| `Day2_Basecalling_mapping_isoforms.ipynb` | [Open in Colab](https://colab.research.google.com/github/USER/REPO/blob/main/day2/Day2_Basecalling_mapping_isoforms.ipynb) | 2.5 h hands-on |
+| `Day2_Basecalling_mapping_isoforms.ipynb` | [Open in Colab](https://colab.research.google.com/github/LedaKatopodi/dRNAseq_Course_2026/blob/main/day2/Day2_Basecalling_mapping_isoforms.ipynb) | 2.5 h hands-on |
 
 Runtime: T4 GPU. Needs `uhrr_5k.pod5` from Day 1 in `MyDrive/drna_course/data/`.
 
