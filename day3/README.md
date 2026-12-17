@@ -4,7 +4,7 @@
 
 | Notebook | Colab | Time |
 | --- | --- | --- |
-| `Day3_PolyA_and_RNA_modifications.ipynb` | [Open in Colab](https://colab.research.google.com/github/USER/REPO/blob/main/day3/Day3_PolyA_and_RNA_modifications.ipynb) | 2.5 h hands-on |
+| `Day3_PolyA_and_RNA_modifications.ipynb` | [Open in Colab](https://colab.research.google.com/github/LedaKatopodi/dRNAseq_Course_2026/blob/main/day3/Day3_PolyA_and_RNA_modifications.ipynb) | 2.5 h hands-on |
 
 Runtime: CPU is enough. Self-contained: a background job (Part 0, ~10 min) prepares the data during the lecture.
 
