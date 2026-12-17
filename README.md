@@ -1,5 +1,5 @@
 # dRNAseq_Course_2026: a 4-day bioinformatics course
-Course material on the bioinformatics course of dRNAseq data analysis for Physalia Courses: https://www.physalia-courses.org/courses-workshops/course59c/.
+Course material on the bioinformatics course of dRNAseq data analysis for [Physalia Courses](https://www.physalia-courses.org/courses-workshops/course59c/).
 
 **From raw nanopore signal to isoforms, poly(A) tails, and RNA modifications, with public data only.**
 
