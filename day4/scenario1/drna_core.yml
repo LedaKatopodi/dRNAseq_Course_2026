@@ -1,0 +1,22 @@
+name: drna_core
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - minimap2>=2.28
+  - samtools>=1.20
+  - seqkit
+  - bedtools
+  - gffread
+  - gffcompare
+  - stringtie>=2.2
+  - isoquant>=3.6
+  - pysam
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - upsetplot
+  - jupyterlab
+  - ipykernel
+  - awscli
