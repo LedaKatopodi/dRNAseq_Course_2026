@@ -4,8 +4,8 @@
 
 | Notebook | Colab | Time |
 | --- | --- | --- |
-| `Day1_Nanopore_basics_POD5.ipynb` | [Open in Colab](https://colab.research.google.com/github/USER/REPO/blob/main/day1/Day1_Nanopore_basics_POD5.ipynb) | 2 h hands-on |
-| `Day1_Extra_exercises.ipynb` (optional) | [Open in Colab](https://colab.research.google.com/github/USER/REPO/blob/main/day1/Day1_Extra_exercises.ipynb) | 1–2 h extra |
+| `Day1_Nanopore_basics_POD5.ipynb` | [Open in Colab](https://colab.research.google.com/github/LedaKatopodi/dRNAseq_Course_2026/blob/main/day1/Day1_Nanopore_basics_POD5.ipynb) | 2 h hands-on |
+| `Day1_Extra_exercises.ipynb` (optional) | [Open in Colab](https://colab.research.google.com/github/LedaKatopodi/dRNAseq_Course_2026/blob/main/day1/Day1_Extra_exercises.ipynb) | 1–2 h extra |
 
 Runtime: T4 GPU (for the basecalling steps).
 
