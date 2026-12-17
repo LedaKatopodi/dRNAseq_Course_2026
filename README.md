@@ -35,7 +35,6 @@ Every cell is designed to finish in under 5 minutes. Days build on each other: D
 | Data | Used on | Link |
 | --- | --- | --- |
 | ONT UHRR / HG002 direct RNA release (RNA004) | Days 1–4 | https://epi2me.nanoporetech.com/ (bucket `s3://ont-open-data/UHRR_HG002_2026.06/`) |
-| Unmodified in vitro transcribed (IVT) controls, Diensthuber *et al.* 2026 | Day 3 | https://github.com/novoalab/ONT_basecalling_models |
 | tRIBO-seq example data | Day 4 | https://github.com/novoalab/tRIBO-seq |
 | rRNA modification tables + lung reads (GEO GSE264668) | Day 4 | https://github.com/novoalab/epitranscriptomic_fingerprinting |
 | Human reference and annotation | all | UCSC hg38 (https://hgdownload.soe.ucsc.edu/), GENCODE (https://www.gencodegenes.org/) |
