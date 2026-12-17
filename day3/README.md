@@ -30,7 +30,6 @@ Runtime: CPU is enough. Self-contained: a background job (Part 0, ~10 min) prepa
 
 - ONT UHRR/HG002 RNA004 BAMs with poly(A) (`pt`/`pa`) and modification (`MM`/`ML`) tags, chr19 reads
 - UCSC RefSeq mRNA sequences
-- IVT controls from Diensthuber *et al.* 2026: https://github.com/novoalab/ONT_basecalling_models (ENA PRJEB91026)
 
 ## Tools
 
